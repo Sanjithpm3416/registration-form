@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .registration-form {
+            max-width: 500px;
+            margin: auto;
+            padding: 200px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(207, 2, 2, 0.989);
+        }
+        .registration-form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .registration-form label {
+            font-weight: bold;
+            display: block;
+            margin: 10px 0 5px;
+        }
+        .registration-form input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #030303;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        .registration-form input[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;/changes the mouse cursor to a hand icon/
+        }
+        .registration-form input[type="submit"]:hover {
+            background-color: #218838;
+        }
+    </style>
+</head>
+<body>
+<div class="registration-form">
+    <h2>Registration Form</h2>
+    <form action="submit_form.html" method="post"> <!--where to send your data and how to deliver it-->
+        <label for="name">Full Name:</label> <!--for="name" links the label to the input field that has the id="name"-->
+        <input type="text" id="name" name="name" required><!--If the user types "John," the server receives it as name=John-->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><!--required"Please fill out this field"if they try to skip it-->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+        <label for="gender">Gender:</label> <!--multiple inputs that all belong to one category-->
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <br>
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <input type="submit" value="Register"><!--Value=register -This is simply the label that appears on top of the button-->
+    </form>
+</div>
+</body>
+</html>
